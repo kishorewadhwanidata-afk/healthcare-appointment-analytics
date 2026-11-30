@@ -42,3 +42,11 @@ Source: Kaggle
 ## Business Impact
 To be evaluated after completing
 data analysis and model development.
+
+## Power BI Dashboard Screenshots
+
+### Dashboard Overview
+![Dashboard Overview](screenshots/Healthcare_Dashboard_Overview.png)
+
+### Detailed Analysis
+![Detailed Analysis](screenshots/Healthcare_Dashboard_Details.png)
